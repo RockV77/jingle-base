@@ -352,6 +352,42 @@
     {
       "game": "Ratchet and Clank Going Commando",
       "file": "jingles/RatchetClankGC - Jingle.mp3"
+    },
+    {
+      "game": "Mega Man X4",
+      "file": "jingles/MMX4 - Jingle.mp3"
+    },
+    {
+      "game": "Mega Man X5",
+      "file": "jingles/MMX5 - Jingle.mp3"
+    },
+    {
+      "game": "Mega Man X6",
+      "file": "jingles/MMX6 - Jingle.mp3"
+    },
+    {
+      "game": "Mega Man X7",
+      "file": "jingles/MMX7 - Jingle.mp3"
+    },
+    {
+      "game": "Mega Man X8",
+      "file": "jingles/MMX8 - Jingle.mp3"
+    },
+    {
+      "game": "Mega Man X Dive",
+      "file": "jingles/MMXDive - Jingle.mp3"
+    },
+    {
+      "game": "Mega Man X Regenesis",
+      "file": "jingles/MMXRegenesis - Jingle.mp3"
+    },
+    {
+      "game": "Sonic 3 Air",
+      "file": "jingles/Sonic3Air - Jingle.mp3"
+    },
+    {
+      "game": "SpongeBob Battle For Bikini Bottom",
+      "file": "jingles/SpongeBFBB - Jingle.mp3"
     }
   ]
 }
